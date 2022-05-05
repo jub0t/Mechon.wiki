@@ -1,6 +1,6 @@
 If you are using Nginx as reverse proxy you can use the configuration below.
 
-```nginx.conf
+```nginx
 server  {
     listen 80;
     server_name    server.jubot.site; ## Your Server
